@@ -2,6 +2,20 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "A87IcvznLQw",
+   "title": "500 views can beat 10,000. Track the conversion rate",
+   "published": "2026-12-13T18:00:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/A87IcvznLQw/hqdefault.jpg",
+   "thumb_local": "assets/yt/A87IcvznLQw.jpg"
+  },
+  {
+   "id": "7UmdwqI8WMU",
+   "title": "If the goodbye hurts, you spent your time well",
+   "published": "2026-12-13T14:00:18+00:00",
+   "thumb": "https://i.ytimg.com/vi/7UmdwqI8WMU/hqdefault.jpg",
+   "thumb_local": "assets/yt/7UmdwqI8WMU.jpg"
+  },
+  {
    "id": "OwNktTjpuRk",
    "title": "Everyone uses the same AI. So what's your edge?",
    "published": "2026-12-06T02:06:05+00:00",
@@ -42,13 +56,6 @@
    "published": "2026-07-09T01:49:58+00:00",
    "thumb": "https://i.ytimg.com/vi/9jXs8TwQdH0/hqdefault.jpg",
    "thumb_local": "assets/yt/9jXs8TwQdH0.jpg"
-  },
-  {
-   "id": "wEq0siBayJY",
-   "title": "I can pack my life in 3 luggage.",
-   "published": "2026-05-19T03:36:43+00:00",
-   "thumb": "https://i.ytimg.com/vi/wEq0siBayJY/hqdefault.jpg",
-   "thumb_local": "assets/yt/wEq0siBayJY.jpg"
   }
  ]
 }
