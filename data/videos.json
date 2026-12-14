@@ -2,6 +2,20 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "Tz4MNlg-q98",
+   "title": "My mom offered me a week at home. I said I'm fine",
+   "published": "2026-12-14T14:00:14+00:00",
+   "thumb": "https://i.ytimg.com/vi/Tz4MNlg-q98/hqdefault.jpg",
+   "thumb_local": "assets/yt/Tz4MNlg-q98.jpg"
+  },
+  {
+   "id": "1XCNiJcKEbs",
+   "title": "LeBron's $8M becomes $3.5M. Your app math is similar",
+   "published": "2026-12-13T22:00:15+00:00",
+   "thumb": "https://i.ytimg.com/vi/1XCNiJcKEbs/hqdefault.jpg",
+   "thumb_local": "assets/yt/1XCNiJcKEbs.jpg"
+  },
+  {
    "id": "A87IcvznLQw",
    "title": "500 views can beat 10,000. Track the conversion rate",
    "published": "2026-12-13T18:00:14+00:00",
@@ -42,20 +56,6 @@
    "published": "2026-07-18T13:53:17+00:00",
    "thumb": "https://i.ytimg.com/vi/ynqTRwKCIik/hqdefault.jpg",
    "thumb_local": "assets/yt/ynqTRwKCIik.jpg"
-  },
-  {
-   "id": "0_Tt3datbTE",
-   "title": "My Mom Asked If I Was Okay. I Lied.",
-   "published": "2026-07-13T06:01:37+00:00",
-   "thumb": "https://i.ytimg.com/vi/0_Tt3datbTE/hqdefault.jpg",
-   "thumb_local": "assets/yt/0_Tt3datbTE.jpg"
-  },
-  {
-   "id": "9jXs8TwQdH0",
-   "title": "Why Your Vibe-Coded App Makes $0 (and Theirs Makes $10K/mo)",
-   "published": "2026-07-09T01:49:58+00:00",
-   "thumb": "https://i.ytimg.com/vi/9jXs8TwQdH0/hqdefault.jpg",
-   "thumb_local": "assets/yt/9jXs8TwQdH0.jpg"
   }
  ]
 }
