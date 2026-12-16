@@ -2,6 +2,20 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "8LlVO6ICCE0",
+   "title": "$1.5M in the first year, then a $200K gap due in a month",
+   "published": "2026-12-16T18:00:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/8LlVO6ICCE0/hqdefault.jpg",
+   "thumb_local": "assets/yt/8LlVO6ICCE0.jpg"
+  },
+  {
+   "id": "2qpMq3BTVLA",
+   "title": "$10,000 a month from an app. $4,250 in your pocket",
+   "published": "2026-12-16T14:00:11+00:00",
+   "thumb": "https://i.ytimg.com/vi/2qpMq3BTVLA/hqdefault.jpg",
+   "thumb_local": "assets/yt/2qpMq3BTVLA.jpg"
+  },
+  {
    "id": "A1RmIGCiYmg",
    "title": "Cal AI didn't create demand. 2 ways I find app features",
    "published": "2026-12-15T22:00:30+00:00",
@@ -42,20 +56,6 @@
    "published": "2026-12-14T14:00:14+00:00",
    "thumb": "https://i.ytimg.com/vi/Tz4MNlg-q98/hqdefault.jpg",
    "thumb_local": "assets/yt/Tz4MNlg-q98.jpg"
-  },
-  {
-   "id": "1XCNiJcKEbs",
-   "title": "LeBron's $8M becomes $3.5M. Your app math is similar",
-   "published": "2026-12-13T22:00:15+00:00",
-   "thumb": "https://i.ytimg.com/vi/1XCNiJcKEbs/hqdefault.jpg",
-   "thumb_local": "assets/yt/1XCNiJcKEbs.jpg"
-  },
-  {
-   "id": "A87IcvznLQw",
-   "title": "500 views can beat 10,000. Track the conversion rate",
-   "published": "2026-12-13T18:00:14+00:00",
-   "thumb": "https://i.ytimg.com/vi/A87IcvznLQw/hqdefault.jpg",
-   "thumb_local": "assets/yt/A87IcvznLQw.jpg"
   }
  ]
 }
