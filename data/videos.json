@@ -2,6 +2,13 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "lfeaUVRLr6E",
+   "title": "Only 5% of new App Store apps make $100 a month",
+   "published": "2026-12-16T22:00:06+00:00",
+   "thumb": "https://i.ytimg.com/vi/lfeaUVRLr6E/hqdefault.jpg",
+   "thumb_local": "assets/yt/lfeaUVRLr6E.jpg"
+  },
+  {
    "id": "8LlVO6ICCE0",
    "title": "$1.5M in the first year, then a $200K gap due in a month",
    "published": "2026-12-16T18:00:37+00:00",
@@ -49,13 +56,6 @@
    "published": "2026-12-14T18:00:39+00:00",
    "thumb": "https://i.ytimg.com/vi/JCH-g6HWahc/hqdefault.jpg",
    "thumb_local": "assets/yt/JCH-g6HWahc.jpg"
-  },
-  {
-   "id": "Tz4MNlg-q98",
-   "title": "My mom offered me a week at home. I said I'm fine",
-   "published": "2026-12-14T14:00:14+00:00",
-   "thumb": "https://i.ytimg.com/vi/Tz4MNlg-q98/hqdefault.jpg",
-   "thumb_local": "assets/yt/Tz4MNlg-q98.jpg"
   }
  ]
 }
