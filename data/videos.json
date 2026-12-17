@@ -2,6 +2,27 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "70DTrv0t1eE",
+   "title": "My friends' finished app sat for a month and a half",
+   "published": "2026-12-17T22:00:09+00:00",
+   "thumb": "https://i.ytimg.com/vi/70DTrv0t1eE/hqdefault.jpg",
+   "thumb_local": "assets/yt/70DTrv0t1eE.jpg"
+  },
+  {
+   "id": "IYbAjic_5lU",
+   "title": "$1M from a $10 app could take 100M views",
+   "published": "2026-12-17T18:00:22+00:00",
+   "thumb": "https://i.ytimg.com/vi/IYbAjic_5lU/hqdefault.jpg",
+   "thumb_local": "assets/yt/IYbAjic_5lU.jpg"
+  },
+  {
+   "id": "Pes7ZffzudE",
+   "title": "The biggest thing AI changed for me as a founder",
+   "published": "2026-12-17T14:00:34+00:00",
+   "thumb": "https://i.ytimg.com/vi/Pes7ZffzudE/hqdefault.jpg",
+   "thumb_local": "assets/yt/Pes7ZffzudE.jpg"
+  },
+  {
    "id": "lfeaUVRLr6E",
    "title": "Only 5% of new App Store apps make $100 a month",
    "published": "2026-12-16T22:00:06+00:00",
@@ -35,27 +56,6 @@
    "published": "2026-12-15T18:00:38+00:00",
    "thumb": "https://i.ytimg.com/vi/yaAQeXdAFSw/hqdefault.jpg",
    "thumb_local": "assets/yt/yaAQeXdAFSw.jpg"
-  },
-  {
-   "id": "7R_Okk9l9VI",
-   "title": "AI didn't make me rich. It set me free.",
-   "published": "2026-12-15T14:00:28+00:00",
-   "thumb": "https://i.ytimg.com/vi/7R_Okk9l9VI/hqdefault.jpg",
-   "thumb_local": "assets/yt/7R_Okk9l9VI.jpg"
-  },
-  {
-   "id": "szz4fIdOA5Y",
-   "title": "$1,000 per influencer post and nobody guarantees views",
-   "published": "2026-12-14T22:00:03+00:00",
-   "thumb": "https://i.ytimg.com/vi/szz4fIdOA5Y/hqdefault.jpg",
-   "thumb_local": "assets/yt/szz4fIdOA5Y.jpg"
-  },
-  {
-   "id": "JCH-g6HWahc",
-   "title": "I vibe-coded an app in a week. It got 60 downloads",
-   "published": "2026-12-14T18:00:39+00:00",
-   "thumb": "https://i.ytimg.com/vi/JCH-g6HWahc/hqdefault.jpg",
-   "thumb_local": "assets/yt/JCH-g6HWahc.jpg"
   }
  ]
 }
