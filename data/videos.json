@@ -2,6 +2,20 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "KE0qks5mUU8",
+   "title": "A Better AI Model Won't Get You Paid",
+   "published": "2026-12-19T17:00:02+00:00",
+   "thumb": "https://i.ytimg.com/vi/KE0qks5mUU8/hqdefault.jpg",
+   "thumb_local": "assets/yt/KE0qks5mUU8.jpg"
+  },
+  {
+   "id": "qW3blz_3lfU",
+   "title": "AI does my work. I explore the world.",
+   "published": "2026-12-19T14:00:22+00:00",
+   "thumb": "https://i.ytimg.com/vi/qW3blz_3lfU/hqdefault.jpg",
+   "thumb_local": "assets/yt/qW3blz_3lfU.jpg"
+  },
+  {
    "id": "p1Z0hKD_8bM",
    "title": "A niche of 3,000 paying people is already a business",
    "published": "2026-12-18T22:00:30+00:00",
@@ -42,20 +56,6 @@
    "published": "2026-12-17T18:00:22+00:00",
    "thumb": "https://i.ytimg.com/vi/IYbAjic_5lU/hqdefault.jpg",
    "thumb_local": "assets/yt/IYbAjic_5lU.jpg"
-  },
-  {
-   "id": "Pes7ZffzudE",
-   "title": "The biggest thing AI changed for me as a founder",
-   "published": "2026-12-17T14:00:34+00:00",
-   "thumb": "https://i.ytimg.com/vi/Pes7ZffzudE/hqdefault.jpg",
-   "thumb_local": "assets/yt/Pes7ZffzudE.jpg"
-  },
-  {
-   "id": "lfeaUVRLr6E",
-   "title": "Only 5% of new App Store apps make $100 a month",
-   "published": "2026-12-16T22:00:06+00:00",
-   "thumb": "https://i.ytimg.com/vi/lfeaUVRLr6E/hqdefault.jpg",
-   "thumb_local": "assets/yt/lfeaUVRLr6E.jpg"
   }
  ]
 }
