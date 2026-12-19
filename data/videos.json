@@ -2,6 +2,13 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "wVDJYPEQg9Q",
+   "title": "EIN, DUNS, bank account: $600 and 6 weeks to launch",
+   "published": "2026-12-19T18:00:37+00:00",
+   "thumb": "https://i.ytimg.com/vi/wVDJYPEQg9Q/hqdefault.jpg",
+   "thumb_local": "assets/yt/wVDJYPEQg9Q.jpg"
+  },
+  {
    "id": "KE0qks5mUU8",
    "title": "A Better AI Model Won't Get You Paid",
    "published": "2026-12-19T17:00:02+00:00",
@@ -49,13 +56,6 @@
    "published": "2026-12-17T22:00:09+00:00",
    "thumb": "https://i.ytimg.com/vi/70DTrv0t1eE/hqdefault.jpg",
    "thumb_local": "assets/yt/70DTrv0t1eE.jpg"
-  },
-  {
-   "id": "IYbAjic_5lU",
-   "title": "$1M from a $10 app could take 100M views",
-   "published": "2026-12-17T18:00:22+00:00",
-   "thumb": "https://i.ytimg.com/vi/IYbAjic_5lU/hqdefault.jpg",
-   "thumb_local": "assets/yt/IYbAjic_5lU.jpg"
   }
  ]
 }
