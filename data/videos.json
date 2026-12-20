@@ -2,6 +2,20 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "ovioQI2DexE",
+   "title": "30 to 35% of app revenue goes to marketing. I tested it",
+   "published": "2026-12-20T18:00:38+00:00",
+   "thumb": "https://i.ytimg.com/vi/ovioQI2DexE/hqdefault.jpg",
+   "thumb_local": "assets/yt/ovioQI2DexE.jpg"
+  },
+  {
+   "id": "pUiEwM1TKRM",
+   "title": "Over $20K a month now. My first app barely got downloads",
+   "published": "2026-12-20T14:00:12+00:00",
+   "thumb": "https://i.ytimg.com/vi/pUiEwM1TKRM/hqdefault.jpg",
+   "thumb_local": "assets/yt/pUiEwM1TKRM.jpg"
+  },
+  {
    "id": "hGTqbmads6s",
    "title": "My Reel: 1,000 views, 60 clicks, 20 downloads, 1 payer",
    "published": "2026-12-19T22:00:04+00:00",
@@ -42,20 +56,6 @@
    "published": "2026-12-18T18:00:05+00:00",
    "thumb": "https://i.ytimg.com/vi/UGKoAGo983s/hqdefault.jpg",
    "thumb_local": "assets/yt/UGKoAGo983s.jpg"
-  },
-  {
-   "id": "uH3Gykbi1R8",
-   "title": "If Everyone Uses AI, What's Your Edge?",
-   "published": "2026-12-18T17:00:24+00:00",
-   "thumb": "https://i.ytimg.com/vi/uH3Gykbi1R8/hqdefault.jpg",
-   "thumb_local": "assets/yt/uH3Gykbi1R8.jpg"
-  },
-  {
-   "id": "d5LVAA8s19I",
-   "title": "A $1M a year app gets $700K from the App Store",
-   "published": "2026-12-18T14:00:01+00:00",
-   "thumb": "https://i.ytimg.com/vi/d5LVAA8s19I/hqdefault.jpg",
-   "thumb_local": "assets/yt/d5LVAA8s19I.jpg"
   }
  ]
 }
