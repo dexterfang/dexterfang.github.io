@@ -2,6 +2,13 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "3K41JT3tEwY",
+   "title": "1 step between your finished app and the App Store",
+   "published": "2026-12-20T22:00:10+00:00",
+   "thumb": "https://i.ytimg.com/vi/3K41JT3tEwY/hqdefault.jpg",
+   "thumb_local": "assets/yt/3K41JT3tEwY.jpg"
+  },
+  {
    "id": "ovioQI2DexE",
    "title": "30 to 35% of app revenue goes to marketing. I tested it",
    "published": "2026-12-20T18:00:38+00:00",
@@ -49,13 +56,6 @@
    "published": "2026-12-18T22:00:30+00:00",
    "thumb": "https://i.ytimg.com/vi/p1Z0hKD_8bM/hqdefault.jpg",
    "thumb_local": "assets/yt/p1Z0hKD_8bM.jpg"
-  },
-  {
-   "id": "UGKoAGo983s",
-   "title": "From e-commerce seller to marketing agency, unplanned",
-   "published": "2026-12-18T18:00:05+00:00",
-   "thumb": "https://i.ytimg.com/vi/UGKoAGo983s/hqdefault.jpg",
-   "thumb_local": "assets/yt/UGKoAGo983s.jpg"
   }
  ]
 }
