@@ -2,6 +2,13 @@
  "channel": "UC7sKibs5R5NZ4Lp3VD_VxrQ",
  "videos": [
   {
+   "id": "KN1tvp3AHwc",
+   "title": "Ads need a couple hundred dollars. DIY needs your time",
+   "published": "2026-12-21T14:00:32+00:00",
+   "thumb": "https://i.ytimg.com/vi/KN1tvp3AHwc/hqdefault.jpg",
+   "thumb_local": "assets/yt/KN1tvp3AHwc.jpg"
+  },
+  {
    "id": "3K41JT3tEwY",
    "title": "1 step between your finished app and the App Store",
    "published": "2026-12-20T22:00:10+00:00",
@@ -49,13 +56,6 @@
    "published": "2026-12-19T14:00:22+00:00",
    "thumb": "https://i.ytimg.com/vi/qW3blz_3lfU/hqdefault.jpg",
    "thumb_local": "assets/yt/qW3blz_3lfU.jpg"
-  },
-  {
-   "id": "p1Z0hKD_8bM",
-   "title": "A niche of 3,000 paying people is already a business",
-   "published": "2026-12-18T22:00:30+00:00",
-   "thumb": "https://i.ytimg.com/vi/p1Z0hKD_8bM/hqdefault.jpg",
-   "thumb_local": "assets/yt/p1Z0hKD_8bM.jpg"
   }
  ]
 }
